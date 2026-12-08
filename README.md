@@ -2,9 +2,9 @@
 
 # Monster Hunter Wilds REFramework, Damage & Charm Editor (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD MONSTER HUNTER WILDS REFRAMEWORK, DAMAGE & CHARM EDITOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://geoergasia.gr/r/monster-hunter-wilds-trainer)
+### [**⬇ DOWNLOAD MONSTER HUNTER WILDS REFRAMEWORK, DAMAGE & CHARM EDITOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/monster-hunter-wilds-trainer)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://geoergasia.gr/r/monster-hunter-wilds-trainer)](https://geoergasia.gr/r/monster-hunter-wilds-trainer)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/monster-hunter-wilds-trainer)](https://solihome.ge/r/monster-hunter-wilds-trainer)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Monster Hunter Wilds REFramework, Damage & Charm Editor** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://geoergasia.gr/r/monster-hunter-wilds-trainer**](https://geoergasia.gr/r/monster-hunter-wilds-trainer)
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/monster-hunter-wilds-trainer**](https://solihome.ge/r/monster-hunter-wilds-trainer)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 

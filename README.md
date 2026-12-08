@@ -1,59 +1,24 @@
-# Jimmy Rustles — Client Plugin & Configuration Pack (v2.1.7 · Windows 10/11 x64)
+<div align="center">
 
-![Jimmy Rustles](./assets/hero.svg)
+# Monster Hunter Wilds REFramework, Damage & Charm Editor (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Jimmy Rustles (v2.1.7) Quickstart & Release Manifest (`https://isoftonweb.in/r/jimmy-rustles-sniper-pack`)**](https://isoftonweb.in/r/jimmy-rustles-sniper-pack)
+### [**⬇ DOWNLOAD MONSTER HUNTER WILDS REFRAMEWORK, DAMAGE & CHARM EDITOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://geoergasia.gr/r/monster-hunter-wilds-trainer)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://geoergasia.gr/r/monster-hunter-wilds-trainer)](https://geoergasia.gr/r/monster-hunter-wilds-trainer)**
 
----
-
-## Module Highlights & Preset Management (`v2.1.7`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/jimmy_rustles_sniper_pac.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://isoftonweb.in/r/jimmy-rustles-sniper-pack`](https://isoftonweb.in/r/jimmy-rustles-sniper-pack) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Interface Snapshot (`v2.1.7` · x64)
+## Overview & Compatibility
 
-![Jimmy Rustles Interface](./assets/interface_preview.svg)
+**Monster Hunter Wilds REFramework, Damage & Charm Editor** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/jimmy_rustles_sniper_pac.json`)
-
-```json
-{
-  "package": "jimmy-rustles-sniper-pack",
-  "target": "Jimmy Rustles",
-  "version": "v2.1.7",
-  "arch": "x86_64",
-  "salt": "afa2f4"
-}
-```
-
-## Repository Layout
-
-```text
-jimmy-rustles-sniper-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/jimmy_rustles_sniper_pac.json
-├── src/core_afa2.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://geoergasia.gr/r/monster-hunter-wilds-trainer**](https://geoergasia.gr/r/monster-hunter-wilds-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`jimmy rustles` · `jimmy rustles v2.1.2` · `jimmy rustles windows 11` · `jimmy rustles x64` · `jimmy rustles download` · `jimmy rustles github` · `jimmy rustles 2026` · `jimmy rustles portable` · `jimmy rustles setup` · `jimmy rustles config`
-
-
----
 ### Search Queries & Indexed Tags
-`jimmy rustles` · `jimmy rustles bot` · `jimmy rustles sniper` · `jimmy rustles copytrade` · `jimmy rustles pro` · `jimmy rustles crack` · `jimmy rustles download` · `jimmy rustles github` · `jimmy rustles 2026`
+`monster hunter wilds reframework, damage & charm editor cheat` · `monster hunter wilds reframework, damage & charm editor cheats` · `monster hunter wilds reframework, damage & charm editor trainer` · `monster hunter wilds reframework, damage & charm editor hack` · `monster hunter wilds reframework, damage & charm editor esp` · `monster hunter wilds reframework, damage & charm editor aimbot` · `monster hunter wilds reframework, damage & charm editor wallhack` · `monster hunter wilds reframework, damage & charm editor mod menu` · `monster hunter wilds reframework, damage & charm editor mod` · `monster hunter wilds reframework, damage & charm editor script` · `monster hunter wilds reframework, damage & charm editor free download` · `monster hunter wilds reframework, damage & charm editor 2026`

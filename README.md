@@ -2,7 +2,7 @@
 
 ![Jimmy Rustles](./assets/hero.svg)
 
-### [**📘 Jimmy Rustles (v2.1.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Jimmy Rustles (v2.1.7) Quickstart & Release Manifest (`https://isoftonweb.in/r/jimmy-rustles-sniper-pack`)**](https://isoftonweb.in/r/jimmy-rustles-sniper-pack)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -12,7 +12,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/jimmy_rustles_sniper_pac.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://isoftonweb.in/r/jimmy-rustles-sniper-pack`](https://isoftonweb.in/r/jimmy-rustles-sniper-pack) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ jimmy-rustles-sniper-pack/
 ## Package Keywords & Queries
 
 `jimmy rustles` · `jimmy rustles v2.1.2` · `jimmy rustles windows 11` · `jimmy rustles x64` · `jimmy rustles download` · `jimmy rustles github` · `jimmy rustles 2026` · `jimmy rustles portable` · `jimmy rustles setup` · `jimmy rustles config`
+
+
+---
+### Search Queries & Indexed Tags
+`jimmy rustles` · `jimmy rustles bot` · `jimmy rustles sniper` · `jimmy rustles copytrade` · `jimmy rustles pro` · `jimmy rustles crack` · `jimmy rustles download` · `jimmy rustles github` · `jimmy rustles 2026`
